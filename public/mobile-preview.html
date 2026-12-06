@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile preview</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #0f172a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        padding: 8px;
+        height: 100vh;
+        font-family: system-ui, sans-serif;
+      }
+      .phone {
+        width: 390px;
+        height: calc(100vh - 16px);
+        border: 0;
+        background: #fff;
+        border-radius: 14px;
+        box-shadow: 0 0 0 2px #334155;
+      }
+      .label { color: #94a3b8; font-size: 11px; letter-spacing: 0.1em; }
+    </style>
+  </head>
+  <body>
+    <iframe class="phone" src="/" title="Mobile app preview"></iframe>
+  </body>
+</html>
